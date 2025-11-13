@@ -1,0 +1,17 @@
+@charset "UTF-8";
+.principal {
+}
+.principal #video {
+	width: 560px;
+	height: 315px;
+	position: absolute;
+}
+.principal #thumbnails {
+	width: 150px;
+	height: 224px;
+	position: absolute;
+}
+#thumbnails img {
+	width: 230px;
+	height: 300px;
+}
